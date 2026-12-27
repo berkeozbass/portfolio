@@ -2,7 +2,7 @@
 
 Personal portfolio site of Berke Özbaş, cybersecurity analyst and physics student at Ankara University.
 
-**Live:** https://berkeportfoliovercel.vercel.app
+**Live:** https://berkeozbas.vercel.app
 
 ## Features
 
