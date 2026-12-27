@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="description" content="Berke Özbaş, cybersecurity analyst and physics student at Ankara University. Projects in networking and security tooling. Also a bassist, singer, songwriter and music producer.">
+    <meta name="author" content="Berke Özbaş">
+    <meta name="theme-color" content="#07070a">
+    <title>Berke Özbaş · Cybersecurity Analyst</title>
+
+    <script>document.documentElement.classList.add('js');</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script src="assets/js/matrix-rain.js" defer></script>
+    <script src="assets/js/glitch.js" defer></script>
+    <script src="assets/js/smooth-scroll.js" defer></script>
+    <script src="assets/js/packet-inspector.js" defer></script>
+    <script src="assets/js/wave-field.js" defer></script>
+    <script src="assets/js/command-palette.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to main content</a>
+
+    <div class="grid-floor" aria-hidden="true"></div>
+    <div class="grid-spotlight" id="gridSpotlight" aria-hidden="true"></div>
+    <canvas id="matrixCanvas" aria-hidden="true"></canvas>
+
+    <div class="site">
+        <header class="header">
+            <div class="wrap">
+                <a class="brand" href="#top">Berke Özbaş<span>.</span></a>
+                <nav class="nav" aria-label="Main">
+                    <a href="#projects">Projects</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                    <button class="cmdk" type="button" id="paletteOpen" aria-haspopup="dialog" aria-label="Open command menu">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        <kbd class="shortcut-key">Ctrl K</kbd>
+                    </button>
+                </nav>
+            </div>
+        </header>
+
+        <main id="main">
+
+            <!-- Hero -->
+            <section class="hero" id="top" aria-labelledby="heroGlitchHeading">
+                <canvas id="waveCanvas" class="wave" aria-hidden="true"></canvas>
+                <div class="wrap">
+                    <div class="hero-inner">
+                        <h1 id="heroGlitchHeading" class="hero-title" aria-label="Berke Özbaş">BERKE ÖZBAŞ</h1>
+                        <p class="hero-lead">
+                            Cybersecurity analyst and physics student. I build tools around low-level networking, telemetry analysis and defensive scripting.
+                        </p>
+                        <div class="actions">
+                            <a class="btn btn-primary" href="#projects">View projects</a>
+                            <a class="btn btn-ghost" href="#about">About me</a>
+                        </div>
+                        <div class="hero-links">
+                            <a class="icon-link" href="https://github.com/berkeozbass" target="_blank" rel="noopener noreferrer">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+                                GitHub
+                            </a>
+                            <a class="icon-link" href="https://linkedin.com/in/berke-özbaş-782a69298/" target="_blank" rel="noopener noreferrer">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+                                LinkedIn
+                            </a>
+                        </div>
+                        <p class="hero-tip">Press <kbd class="shortcut-key">Ctrl K</kbd> to jump anywhere on the site.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects -->
+            <section class="section" id="projects" aria-labelledby="projectsTitle">
+                <div class="wrap">
+                    <div class="section-head reveal">
+                        <h2 id="projectsTitle">Selected projects</h2>
+                        <p>Security tooling, network analysis and interface work, from shipped builds to work in progress.</p>
+                    </div>
+
+                    <div class="projects">
+                        <article class="card featured rise">
+                            <div class="card-top">
+                                <div>
+                                    <p class="card-area">Interface architecture</p>
+                                    <h3>Cyberdeck Interface</h3>
+                                </div>
+                                <span class="status live">Active</span>
+                            </div>
+                            <p>
+                                A fast, accessible showcase site designed for security researchers. It is built to WCAG AA,
+                                with careful keyboard focus management, GPU-accelerated canvas rendering and responsive
+                                design tokens, all without framework overhead.
+                            </p>
+                            <ul class="tags" aria-label="Technologies">
+                                <li>HTML5 / Tailwind</li>
+                                <li>Vanilla JavaScript</li>
+                                <li>WCAG AA accessibility</li>
+                                <li>Canvas 2D</li>
+                                <li>Design tokens</li>
+                            </ul>
+                            <div class="card-foot">
+                                <a class="card-link" href="https://angoratech.me" target="_blank" rel="noopener noreferrer">
+                                    Visit the startup website <span aria-hidden="true">↗</span>
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="card rise">
+                            <div class="card-top">
+                                <div>
+                                    <p class="card-area">Telemetry and reconnaissance</p>
+                                    <h3>OSINT Dashboard</h3>
+                                </div>
+                                <span class="status">In development</span>
+                            </div>
+                            <p>
+                                A distributed metadata aggregator that queries public reconnaissance endpoints, validates
+                                DNS health and surfaces exposed attack vectors through asynchronous automation.
+                            </p>
+                            <p class="card-note"><strong>Responsible use</strong> Collects only publicly available information, and runs only against domains I own or have permission to assess.</p>
+                            <ul class="tags" aria-label="Technologies">
+                                <li>Asyncio</li>
+                                <li>REST APIs</li>
+                                <li>OSINT tooling</li>
+                                <li>Data sanitization</li>
+                            </ul>
+                        </article>
+
+                        <article class="card rise">
+                            <div class="card-top">
+                                <div>
+                                    <p class="card-area">Cryptographic vault</p>
+                                    <h3>Password Manager</h3>
+                                </div>
+                                <span class="status">In development</span>
+                            </div>
+                            <p>
+                                A command-line credential vault with local authenticated encryption. Memory-hard password
+                                hashing protects the vault against brute-force attacks when it sits on untrusted local storage.
+                            </p>
+                            <ul class="tags" aria-label="Technologies">
+                                <li>AES-256-GCM</li>
+                                <li>Argon2id</li>
+                                <li>CLI systems</li>
+                                <li>Cryptography libraries</li>
+                            </ul>
+                        </article>
+
+                        <article class="card rise">
+                            <div class="card-top">
+                                <div>
+                                    <p class="card-area">Wireless analysis</p>
+                                    <h3>WiFi Tracking Logger</h3>
+                                </div>
+                                <span class="status">In development</span>
+                            </div>
+                            <p>
+                                Passively captures and decodes raw 802.11 beacon frames to monitor network presence and
+                                density in real time across virtualized environments, with automated PCAP logging and
+                                alert pipelines.
+                            </p>
+                            <p class="card-note"><strong>Responsible use</strong> Tested only on my own networks and in an isolated lab environment. It is not meant for monitoring networks or people without consent.</p>
+                            <ul class="tags" aria-label="Technologies">
+                                <li>Python 3.11</li>
+                                <li>Scapy</li>
+                                <li>802.11 protocols</li>
+                                <li>Linux wlan0mon</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About -->
+            <section class="section alt" id="about" aria-labelledby="aboutTitle">
+                <div class="wrap">
+                    <div class="section-head reveal">
+                        <h2 id="aboutTitle">About me</h2>
+                    </div>
+
+                    <div class="about">
+                        <div class="about-text reveal">
+                            <p>
+                                I'm an undergraduate physics student at Ankara University. Separately from my studies, I've focused on
+                                cybersecurity since 2024, with a strong interest in network protocol telemetry, Linux systems administration and defensive scripting. Most of my work
+                                centres on dissecting packet data with Scapy and testing how well networks hold up under
+                                pressure. Outside of security, I'm a musician: I play bass guitar, sing, write songs and produce music.
+                            </p>
+                            <ul class="focus" aria-label="Areas of focus">
+                                <li>Network protocol telemetry</li>
+                                <li>Linux systems administration</li>
+                                <li>Defensive scripting</li>
+                                <li>Packet analysis with Scapy</li>
+                                <li>Music production</li>
+                            </ul>
+                        </div>
+
+                        <div class="timeline reveal">
+                            <h3>Timeline</h3>
+                            <ol>
+                                <li>
+                                    <p class="when">2026</p>
+                                    <h4>Vice President, Nuclear and Accelerator Technologies Society (NÜHTET)</h4>
+                                    <p>Helped lead the Ankara University student society focused on nuclear and accelerator technologies.</p>
+                                </li>
+                                <li>
+                                    <p class="when">2024 – Present</p>
+                                    <h4>Cybersecurity, independent work</h4>
+                                    <p>Applied network analysis, kernel configuration and defensive security testing.</p>
+                                </li>
+                                <li>
+                                    <p class="when">2022 – Present</p>
+                                    <h4>Physics, Ankara University</h4>
+                                    <p>Undergraduate degree in physics.</p>
+                                </li>
+                                <li>
+                                    <p class="when">2020 – Present</p>
+                                    <h4>Music: bass, vocals, songwriting &amp; production</h4>
+                                    <p>Bass guitarist and singer. I write my own songs and produce my own recordings.</p>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact -->
+            <section class="section" id="contact" aria-labelledby="contactTitle">
+                <div class="wrap">
+                    <div class="section-head reveal">
+                        <h2 id="contactTitle">Get in touch</h2>
+                        <p>The best way to reach me is by email. You can also find me on GitHub and LinkedIn.</p>
+                    </div>
+                    <div class="contact reveal">
+                        <div class="contact-email">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                            <div>
+                                <strong>Email</strong>
+                                <a href="mailto:berkeozbas003@gmail.com">berkeozbas003@gmail.com</a>
+                            </div>
+                            <button type="button" class="copy-btn" data-copy="berkeozbas003@gmail.com" aria-label="Copy email address">Copy</button>
+                        </div>
+                        <a href="https://github.com/berkeozbass" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+                            <div>
+                                <strong>GitHub</strong>
+                                <span>@berkeozbass</span>
+                            </div>
+                        </a>
+                        <a href="https://linkedin.com/in/berke-özbaş-782a69298/" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+                            <div>
+                                <strong>LinkedIn</strong>
+                                <span>Berke Özbaş</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="wrap">
+                <span>© 2026 Berke Özbaş</span>
+                <nav aria-label="Social">
+                    <a href="mailto:berkeozbas003@gmail.com">Email</a>
+                    <a href="https://github.com/berkeozbass" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://linkedin.com/in/berke-özbaş-782a69298/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </nav>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Command menu (Ctrl+K / ⌘K) -->
+    <div class="palette" id="palette" hidden data-native-scroll>
+        <div class="palette-backdrop" data-close></div>
+        <div class="palette-panel" role="dialog" aria-modal="true" aria-label="Command menu">
+            <div class="palette-search">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <input id="paletteInput" type="text" role="combobox" aria-expanded="true" aria-controls="paletteList" aria-autocomplete="list" aria-label="Search commands" placeholder="Type a command or search…" autocomplete="off" spellcheck="false">
+                <kbd>Esc</kbd>
+            </div>
+            <ul class="palette-list" id="paletteList" role="listbox" aria-label="Commands"></ul>
+            <div class="palette-foot">
+                <span><kbd>↑</kbd> <kbd>↓</kbd> move</span>
+                <span><kbd>Enter</kbd> run</span>
+                <span><kbd class="shortcut-key">Ctrl K</kbd> open or close</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>
